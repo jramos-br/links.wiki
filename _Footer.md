@@ -1,1 +1,1 @@
-I am not claiming authorship of any linked contents or sample code in this page. For authorship information please follow the links to the original documents and read them.
+I am not claiming authorship of any linked content or sample code in this page. For authorship information please follow the links to the original documents and read them.
