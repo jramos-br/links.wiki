@@ -1,5 +1,5 @@
 A list of posts in the Raymond Chen's famous blog **[The Old New Thing](https://devblogs.microsoft.com/oldnewthing/)**,
-that has helped me a lot in the development of Windows applications.
+which have helped me a lot in the development of Windows applications.
 
 ### The Dialog Series
 * [The dialog manager, part 1: Warm-ups](https://devblogs.microsoft.com/oldnewthing/20050329-00/?p=36043)
