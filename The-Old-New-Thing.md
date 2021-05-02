@@ -16,5 +16,8 @@ which have helped me a lot in the development of Windows applications.
 * [Why do we need IsDialogMessage at all?](https://devblogs.microsoft.com/oldnewthing/20120416-00/?p=7853)
 * [What does TranslateAccelerator do?](https://devblogs.microsoft.com/oldnewthing/20080523-00/?p=22203)
 
+### Menus
+* [When will the window manager destroy a menu automatically, and when do I need to do it manually?](https://devblogs.microsoft.com/oldnewthing/20100527-00/?p=13903)
+
 ### A far more complete list of links to The Old New Thing
 * [The Old New Win32API](https://github.com/mity/old-new-win32api)
