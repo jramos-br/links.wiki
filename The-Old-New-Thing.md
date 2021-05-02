@@ -18,6 +18,7 @@ which have helped me a lot in the development of Windows applications.
 
 ### Menus
 * [When will the window manager destroy a menu automatically, and when do I need to do it manually?](https://devblogs.microsoft.com/oldnewthing/20100527-00/?p=13903)
+* [Restating the obvious about the WM_COMMAND message](https://devblogs.microsoft.com/oldnewthing/20060302-10/?p=32093)
 
 ### A far more complete list of links to The Old New Thing
 * [The Old New Win32API](https://github.com/mity/old-new-win32api)
