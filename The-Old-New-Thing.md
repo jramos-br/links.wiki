@@ -1,6 +1,10 @@
 A list of posts in the Raymond Chen's famous blog **[The Old New Thing](https://devblogs.microsoft.com/oldnewthing/)**,
 which have helped me a lot in the development of Windows applications.
 
+### Basics
+
+* [The scratch program](https://devblogs.microsoft.com/oldnewthing/?p=43073)
+
 ### The Dialog Series
 * [The dialog manager, part 1: Warm-ups](https://devblogs.microsoft.com/oldnewthing/20050329-00/?p=36043)
 * [The dialog manager, part 2: Creating the frame window](https://devblogs.microsoft.com/oldnewthing/20050330-00/?p=36023)
